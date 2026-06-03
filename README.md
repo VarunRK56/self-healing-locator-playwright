@@ -111,7 +111,3 @@ The test attaches JSON like this to the Playwright report:
   "reason": "The data-testid points to the visible Place order button."
 }
 ```
-
-## LinkedIn Summary
-
-Built a self-healing Playwright automation proof of concept using a local Phi-3 model through Ollama. When a stale CSS locator fails, the framework captures DOM candidates, asks the local model for the best replacement, validates the result in Playwright, and continues the test. This keeps the AI decision auditable and avoids blindly trusting generated selectors.
