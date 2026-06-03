@@ -1,0 +1,27 @@
+{
+  "name": "self-healing-locator-playwright",
+  "version": "1.0.0",
+  "description": "Portfolio-ready Playwright demo that repairs stale locators with a local Phi-3 model through Ollama.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:self-healing": "playwright test tests/self-healing-locator.spec.ts --project=chromium",
+    "test:automation-exercise": "playwright test tests/automation-exercise-self-healing.spec.ts --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "phi3",
+    "ollama",
+    "self-healing",
+    "test-automation",
+    "ai-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "typescript": "^5.9.3"
+  }
+}
